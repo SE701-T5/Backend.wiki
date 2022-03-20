@@ -16,5 +16,6 @@
 14. Implement forum post attachment feature.
 15. Implement user statistics feature.
 16. Implement an event log. 
+17. Implement editing a forum post comment feature in response to HTTP PATCH requests.
 
 (note: that's all we proposed for now, if you have more ideas, feel free to add)
