@@ -1,0 +1,1 @@
+To view Team 5 meeting minutes visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Meeting-Minutes)
