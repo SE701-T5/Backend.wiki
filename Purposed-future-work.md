@@ -19,3 +19,5 @@
 17. Implement editing a forum post comment feature in response to HTTP PATCH requests.
 
 (note: that's all we proposed for now, if you have more ideas, feel free to add)
+
+To view the proposed future work for the frontend repository visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Purposed-future-work(frontend))
