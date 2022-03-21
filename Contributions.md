@@ -66,7 +66,7 @@ General fields of contributions for each contributor is as follows:
 - [Modified the database schema for forum post so that it contains comments as an attribute](https://github.com/SE701-T5/Backend/pull/60)
 - Reviewed, commented, and approved PRs
 - Actively involved in both full-team and backend-team meetings to contribute ideas and also gain ideas
-- Contributed towards the demo content - e.g. [Purposed future work](https://github.com/SE701-T5/Backend/wiki/Purposed-future-work)
+- Contributed towards the demo content - e.g. [Proposed future work](https://github.com/SE701-T5/Backend/wiki/Proposed-future-work)
 - Contributed towards the [wiki](https://github.com/SE701-T5/Backend/wiki)
 
 ### Minxing
