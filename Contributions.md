@@ -105,6 +105,7 @@ General fields of contributions for each contributor is as follows:
 - [Implemented a password hash function](https://github.com/SE701-T5/Backend/pull/69)
 - [Debugged a Heroku deployment issue](https://github.com/SE701-T5/Backend/pull/66)
 - Added unit test for all methods implemented
+- [Do the backend demonstration](https://github.com/SE701-T5/Backend/issues/78)
 
 
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
