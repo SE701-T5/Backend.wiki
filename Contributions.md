@@ -87,11 +87,11 @@ General fields of contributions for each contributor is as follows:
 - Assisted in setting up environments so teammates could run tests locally
 - Created issues for new features/enhancements and or documentation
 - Reviewed, commented, and approved PRs
-- Added the database schema for a forum post
-- Added the database schema for a forum user
-- Implemented an HTTP POST request for user creation
-- Implemented the functionality for a user to have their display name randomly generated upon user creation
-- Implemented an HTTP DELETE request for the deletion of a forum user
+- [Added the database schema for a forum post](https://github.com/SE701-T5/Backend/pull/34)
+- [Added the database schema for a forum user](https://github.com/SE701-T5/Backend/pull/32)
+- [Implemented an HTTP POST request for user creation](https://github.com/SE701-T5/Backend/pull/37)
+- [Implemented the functionality for a user to have their display name randomly generated upon user creation](https://github.com/SE701-T5/Backend/pull/56)
+- [Implemented an HTTP DELETE request for the deletion of a forum user](https://github.com/SE701-T5/Backend/pull/59)
 - [Implemented a password hash function](https://github.com/SE701-T5/Backend/pull/69)
 - [Debugged a Heroku deployment issue](https://github.com/SE701-T5/Backend/pull/66)
 - Added unit test for all methods implemented
