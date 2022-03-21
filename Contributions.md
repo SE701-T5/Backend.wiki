@@ -5,6 +5,7 @@ Contributors to this repo are as follows:
 - Adam — [`R055A`](https://www.github.com/r055a)
 - Dave — [`hiin3d55`](https://github.com/hiin3d55)
 - Minixing — [`AlexMiao7`](https://github.com/AlexMiao7)
+- Kimsong — ['kimslor'](https://github.com/kimslor)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
