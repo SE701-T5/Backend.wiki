@@ -86,6 +86,7 @@ General fields of contributions for each contributor is as follows:
 - Helped other teammates with debugging CI failures
 - Assisted in setting up environments so teammates could run tests locally
 - Created issues for new features/enhancements and or documentation
+- Added unit test for all methods implemented
 - Reviewed, commented, and or approved PRs, these include:
     - [Fixing main repo for demonstration](https://github.com/SE701-T5/Backend/pull/76)
     - [Refactor test suite setup and teardown](https://github.com/SE701-T5/Backend/pull/73)
@@ -104,7 +105,6 @@ General fields of contributions for each contributor is as follows:
 - [Implemented an HTTP DELETE request for the deletion of a forum user](https://github.com/SE701-T5/Backend/pull/59)
 - [Implemented a password hash function](https://github.com/SE701-T5/Backend/pull/69)
 - [Debugged a Heroku deployment issue](https://github.com/SE701-T5/Backend/pull/66)
-- Added unit test for all methods implemented
 - [Do the backend demonstration](https://github.com/SE701-T5/Backend/issues/78)
 
 
