@@ -31,7 +31,7 @@ General fields of contributions for each contributor is as follows:
       - [Add DB forum user schema](https://github.com/SE701-T5/Backend/pull/32)
       - [Implement post request for comment creation](https://github.com/SE701-T5/Backend/pull/60) - I also contributed to this pull request after reviewing it
   - Collaborating in design decisions and technologies being used for the backend
-  - Setting up and maintaing the MongoDB Atlas and Heroku accounts
+  - Setting up and maintaining the MongoDB Atlas and Heroku accounts
   - Helping other team members with task management, development and code reviews
 - Setup Kanban project task management board for the [backend](https://github.com/SE701-T5/Backend/issues/1) and [frontend](https://github.com/SE701-T5/Frontend/issues/1) repositories
 - Add documentation to the backend and frontend repositories - This involves:
