@@ -86,8 +86,17 @@ General fields of contributions for each contributor is as follows:
 - Helped other teammates with debugging CI failures
 - Assisted in setting up environments so teammates could run tests locally
 - Created issues for new features/enhancements and or documentation
-- Reviewed, commented, and approved PRs, these include:
-    - test
+- Reviewed, commented, and or approved PRs, these include:
+    - [Fixing main repo for demonstration](https://github.com/SE701-T5/Backend/pull/76)
+    - [Refactor test suite setup and teardown](https://github.com/SE701-T5/Backend/pull/73)
+    - [Implement logout user functionality](https://github.com/SE701-T5/Backend/pull/71)
+    - [Implement user authentication](https://github.com/SE701-T5/Backend/pull/68)
+    - [Implement post request for comment creation](https://github.com/SE701-T5/Backend/pull/60)
+    - [Add Heroku Continuous Deployment to Action Workflow](https://github.com/SE701-T5/Backend/pull/58)
+    - [Fix Pull Request CI Workflow](https://github.com/SE701-T5/Backend/pull/43)
+    - [Setup Backend Server](https://github.com/SE701-T5/Backend/pull/26)
+    - [Add Node.js Continuous Integration Workflow](https://github.com/SE701-T5/Backend/pull/5)
+    - [adding feature of user search](https://github.com/SE701-T5/Backend/pull/35)
 - [Added the database schema for a forum post](https://github.com/SE701-T5/Backend/pull/34)
 - [Added the database schema for a forum user](https://github.com/SE701-T5/Backend/pull/32)
 - [Implemented an HTTP POST request for user creation](https://github.com/SE701-T5/Backend/pull/37)
