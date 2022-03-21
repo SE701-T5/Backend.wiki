@@ -15,7 +15,19 @@ General fields of contributions for each contributor is as follows:
 - Backend Lead - This involves:
   - Being responsible for the backend repository
   - Maintaining the project management Kanban board and git workflow
-  - Merging and collaboratively reviewing pull requests
+  - Merging all reviewed and approved pull requests to the backend repository
+  - Collaboratively code reviewing pull requests:
+      - [Implement search request for forum post comment](https://github.com/SE701-T5/Backend/pull/79)
+      - [Implementing password hashing](https://github.com/SE701-T5/Backend/pull/69)
+      - [Fixed bug with heroku deployment](https://github.com/SE701-T5/Backend/pull/66)
+      - [Implement forum user deletion](https://github.com/SE701-T5/Backend/pull/59)
+      - [Implement random name generation for forum user](https://github.com/SE701-T5/Backend/pull/56)
+      - [add feature for Forum post search](https://github.com/SE701-T5/Backend/pull/48)
+      - [Add files via upload](https://github.com/SE701-T5/Backend/pull/46)
+      - [HTTP POST request for user creation](https://github.com/SE701-T5/Backend/pull/37)
+      - [Add DB forum post schema](https://github.com/SE701-T5/Backend/pull/34)
+      - [Add DB forum user schema](https://github.com/SE701-T5/Backend/pull/32)
+      - [Implement post request for comment creation](https://github.com/SE701-T5/Backend/pull/60) - I also contributed to this pull request after reviewing it
   - Collaborating in design decisions and technologies being used for the backend
   - Setting up and maintaing the MongoDB Atlas and Heroku accounts
   - Helping other team members with task management, development and code reviews
@@ -30,6 +42,7 @@ General fields of contributions for each contributor is as follows:
     - [A brief description of the project in the About section of the backend repository](https://github.com/SE701-T5/Backend/issues/70)
 - [Setup Node.js continuous integration for the backend repository](https://github.com/SE701-T5/Backend/pull/5)
     - [Fix Node.js CI workflow for pull requests](https://github.com/SE701-T5/Backend/pull/44)
+    - [Fix CI/CD sequential testing](https://github.com/SE701-T5/Backend/pull/64)
 - [Setup Node.js continuous deployment to Heroku for the backend repository](https://github.com/SE701-T5/Backend/pull/58)
     - [Fix Node.js CI/CD workflow for the main backend repository](https://github.com/SE701-T5/Backend/pull/62) 
 - [Collaboratively setup the server and the MongoDB database](https://github.com/SE701-T5/Backend/pull/26)
@@ -43,7 +56,7 @@ General fields of contributions for each contributor is as follows:
 - [Implemented an HTTP PATCH request for editing forum post data with multiple test cases for success and error responses](https://github.com/SE701-T5/Backend/pull/53)
 - [Implemented an HTTP POST request for removing all data from database collections with automated testing](https://github.com/SE701-T5/Backend/pull/47)
 - [Refactor test suite setup and teardown for optimal performance time in automated testing of the backend repository](https://github.com/SE701-T5/Backend/pull/73)
-- [Fix main repository for the demonstration](https://github.com/SE701-T5/Backend/pull/76)
+- [Fix main repository merge conflict (caused by pull requests passing CI testing and not showing any indication of merge conflict) for the demonstration](https://github.com/SE701-T5/Backend/pull/76)
 
 ### ...
 - ...
