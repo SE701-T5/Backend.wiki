@@ -4,6 +4,7 @@ Contributors to this repo are as follows:
 
 - Adam — [`R055A`](https://www.github.com/r055a)
 - Dave — [`hiin3d55`](https://github.com/hiin3d55)
+- Minixing — [`AlexMiao7`](https://github.com/AlexMiao7)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
@@ -67,6 +68,13 @@ General fields of contributions for each contributor is as follows:
 - Actively involved in both full-team and backend-team meetings to contribute ideas and also gain ideas
 - Contributed towards the demo content - e.g. [Purposed future work](https://github.com/SE701-T5/Backend/wiki/Purposed-future-work)
 - Contributed towards the [wiki](https://github.com/SE701-T5/Backend/wiki)
+
+### Minxing
+- [Implement request for user search](https://github.com/SE701-T5/Backend/pull/35)
+- [Implement search request for forum post](https://github.com/SE701-T5/Backend/pull/48)
+- [Implement search request for forum post comment](https://github.com/SE701-T5/Backend/pull/79)
+- Added unit tests for search request for forum post / request for user search / search request for forum post comment
+- Reviewed, commented, and approved PRs
 
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
