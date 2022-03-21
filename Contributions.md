@@ -83,10 +83,11 @@ General fields of contributions for each contributor is as follows:
 
 ### Kimsong
 - Aided in the creation of the database using MongoDB Atlas
-- Help others with debugging CI failures
+- Helped other teammates with debugging CI failures
 - Assisted in setting up environments so teammates could run tests locally
 - Created issues for new features/enhancements and or documentation
-- Reviewed, commented, and approved PRs
+- Reviewed, commented, and approved PRs, these include:
+    - test
 - [Added the database schema for a forum post](https://github.com/SE701-T5/Backend/pull/34)
 - [Added the database schema for a forum user](https://github.com/SE701-T5/Backend/pull/32)
 - [Implemented an HTTP POST request for user creation](https://github.com/SE701-T5/Backend/pull/37)
