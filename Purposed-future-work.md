@@ -12,7 +12,7 @@
 10. Implement database resample feature.
 11. Implement admin authentication.
 12. Refactor API to GraphQL.
-13. Implement security features.
+13. Add security features.
 14. Implement forum post attachment feature.
 15. Implement user statistics feature.
 16. Implement an event log. 
@@ -20,4 +20,4 @@
 
 (note: that's all we proposed for now, if you have more ideas, feel free to add)
 
-To view the proposed future work for the frontend repository visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Purposed-future-work(frontend))
+**To view the proposed future work for the frontend repository visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Purposed-future-work(frontend))**
