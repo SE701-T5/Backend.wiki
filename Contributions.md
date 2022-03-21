@@ -81,5 +81,21 @@ General fields of contributions for each contributor is as follows:
 - Involved in both full-team and backend-team meetings to gain ideas
 - Contributed towards the [wiki](https://github.com/SE701-T5/Backend/wiki)
 
+### Kimsong
+- Aided in the creation of the database using MongoDB Atlas
+- Help others with debugging CI failures
+- Assisted in setting up environments so teammates could run tests locally
+- Created issues for new features/enhancements and or documentation
+- Reviewed, commented, and approved PRs
+- Added the database schema for a forum post
+- Added the database schema for a forum user
+- Implemented an HTTP POST request for user creation
+- Implemented the functionality for a user to have their display name randomly generated upon user creation
+- Implemented an HTTP DELETE request for the deletion of a forum user
+- [Implemented a password hash function](https://github.com/SE701-T5/Backend/pull/69)
+- [Debugged a Heroku deployment issue](https://github.com/SE701-T5/Backend/pull/66)
+- Added unit test for all methods implemented
+
+
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
