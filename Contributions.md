@@ -3,7 +3,7 @@
 Contributors to this repo are as follows:
 
 - Adam — [`R055A`](https://www.github.com/r055a)
-- 
+- Dave — [`hiin3d55`](https://github.com/hiin3d55)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
@@ -58,9 +58,15 @@ General fields of contributions for each contributor is as follows:
 - [Refactor test suite setup and teardown for optimal performance time in automated testing of the backend repository](https://github.com/SE701-T5/Backend/pull/73)
 - [Fix main repository merge conflict (caused by pull requests passing CI testing and not showing any indication of merge conflict) for the demonstration](https://github.com/SE701-T5/Backend/pull/76)
 
-### ...
-- ...
-- ...
+### Dave
+- [Implemented HTTP POST request for creating forum post comments](https://github.com/SE701-T5/Backend/pull/60)
+- [Added tests for for Create Comment request](https://github.com/SE701-T5/Backend/pull/60)
+- [Added the database schema for a forum post comment](https://github.com/SE701-T5/Backend/pull/60)
+- [Modified the database schema for forum post so that it contains comments as an attribute](https://github.com/SE701-T5/Backend/pull/60)
+- Reviewed, commented, and approved PRs
+- Actively involved in both full-team and backend-team meetings to contribute ideas and also gain ideas
+- Contributed towards the demo content - e.g. [Purposed future work](https://github.com/SE701-T5/Backend/wiki/Purposed-future-work)
+- Contributed towards the [wiki](https://github.com/SE701-T5/Backend/wiki)
 
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
