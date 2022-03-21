@@ -73,8 +73,12 @@ General fields of contributions for each contributor is as follows:
 - [Implement request for user search](https://github.com/SE701-T5/Backend/pull/35)
 - [Implement search request for forum post](https://github.com/SE701-T5/Backend/pull/48)
 - [Implement search request for forum post comment](https://github.com/SE701-T5/Backend/pull/79)
-- Added unit tests for search request for forum post / request for user search / search request for forum post comment
+- [Added unit tests for request for user search](https://github.com/SE701-T5/Backend/pull/35)
+- [Added unit tests for search request for forum post](https://github.com/SE701-T5/Backend/pull/48)
+- [Added unit tests for search request for forum post comment](https://github.com/SE701-T5/Backend/pull/79)
 - Reviewed, commented, and approved PRs
+- Involved in both full-team and backend-team meetings to gain ideas
+- Contributed towards the [wiki](https://github.com/SE701-T5/Backend/wiki)
 
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
