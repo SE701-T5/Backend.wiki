@@ -120,5 +120,10 @@ General fields of contributions for each contributor is as follows:
 - [Created endpoints to view and update information about the currently logged in user](https://github.com/SE701-T5/Backend/pull/101)
 - [Added support for profile pictures](https://github.com/SE701-T5/Backend/pull/101)
 
+### John
+- [Fix existing endpoints](https://github.com/SE701-T5/Backend/pull/102)
+- [Assist with converting endpoints from callback to promises](https://github.com/SE701-T5/Backend/pull/102)
+
+
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
