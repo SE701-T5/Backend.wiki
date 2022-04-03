@@ -119,6 +119,9 @@ General fields of contributions for each contributor is as follows:
 ### Oscar
 - [Created endpoints to view and update information about the currently logged in user](https://github.com/SE701-T5/Backend/pull/101)
 - [Added support for profile pictures](https://github.com/SE701-T5/Backend/pull/101)
+    - Updating existing endpoints
+    - Updating existing user schema
+    - Serve images from static uploads folder
 
 ### John
 - [Fix existing endpoints](https://github.com/SE701-T5/Backend/pull/102)
