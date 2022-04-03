@@ -116,7 +116,7 @@ General fields of contributions for each contributor is as follows:
 - Debugged and fixed endpoints that didn't match the test suite and expected results
 
 ### Oscar
-- [Created endpoints to view and update information about the current user](https://github.com/SE701-T5/Backend/pull/101)
+- [Created endpoints to view and update information about the currently logged in user](https://github.com/SE701-T5/Backend/pull/101)
 - [Added support for profile pictures](https://github.com/SE701-T5/Backend/pull/101)
 
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
