@@ -129,6 +129,14 @@ General fields of contributions for each contributor is as follows:
 - [Fix existing endpoints](https://github.com/SE701-T5/Backend/pull/102)
 - [Assist with converting endpoints from callback to promises](https://github.com/SE701-T5/Backend/pull/102)
 
+### Luxman
+- [Fix existing endpoints](https://github.com/SE701-T5/Backend/pull/102)
+- [Assist with converting endpoints from callback to promises](https://github.com/SE701-T5/Backend/pull/102)
+
+### Simon
+- [Fix existing endpoints](https://github.com/SE701-T5/Backend/pull/102)
+- [Assist with converting endpoints from callback to promises](https://github.com/SE701-T5/Backend/pull/102)
+
 ### Abhi
 - [Co-programmed on user profile endpoint](https://github.com/SE701-T5/Backend/pull/101)
 - Helped with uploading of images to static folder using Multer
