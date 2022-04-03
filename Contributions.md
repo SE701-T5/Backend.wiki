@@ -7,6 +7,7 @@ Contributors to this repo are as follows:
 - Minixing — [`AlexMiao7`](https://github.com/AlexMiao7)
 - Kimsong — [`kimslor`](https://github.com/kimslor)
 - Andreas -  [`wqsz7xn`](https://github.com/wqsz7xn)
+- Oscar - [`oscarli00`](https://github.com/oscarli00)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
