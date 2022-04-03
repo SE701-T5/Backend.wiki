@@ -6,6 +6,7 @@ Contributors to this repo are as follows:
 - Dave — [`hiin3d55`](https://github.com/hiin3d55)
 - Minixing — [`AlexMiao7`](https://github.com/AlexMiao7)
 - Kimsong — [`kimslor`](https://github.com/kimslor)
+- Andreas -  [`wqsz7xn`](https://github.com/wqsz7xn)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
@@ -107,6 +108,10 @@ General fields of contributions for each contributor is as follows:
 - [Debugged a Heroku deployment issue](https://github.com/SE701-T5/Backend/pull/66)
 - [Do the backend demonstration](https://github.com/SE701-T5/Backend/issues/78)
 
-
+### Andreas
+- Converted all tests to modern typescript. Including replacing all callbacks in tests to use async/await.
+- Extended the test suite to cover new and changed endpoints
+- Reorganized the test suite to use a manageable format
+- https://github.com/SE701-T5/Backend/issues/97
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
