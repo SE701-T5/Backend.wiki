@@ -113,5 +113,6 @@ General fields of contributions for each contributor is as follows:
 - Extended the test suite to cover new and changed endpoints
 - Reorganized the test suite to use a manageable format
 - https://github.com/SE701-T5/Backend/issues/97
+
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
