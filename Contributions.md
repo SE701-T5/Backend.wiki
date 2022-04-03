@@ -8,7 +8,7 @@ Contributors to this repo are as follows:
 - Kimsong — [`kimslor`](https://github.com/kimslor)
 - Andreas -  [`wqsz7xn`](https://github.com/wqsz7xn)
 - Oscar - [`oscarli00`](https://github.com/oscarli00)
-- Abhi - ['AbhiRehal'](https://github.com/AbhiRehal)
+- Abhi - [`AbhiRehal`](https://github.com/AbhiRehal)
 - Brooke [`brookeknowles`](https://github.com/brookeknowles)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
