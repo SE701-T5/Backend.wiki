@@ -9,6 +9,7 @@ Contributors to this repo are as follows:
 - Andreas -  [`wqsz7xn`](https://github.com/wqsz7xn)
 - Oscar - [`oscarli00`](https://github.com/oscarli00)
 - Abhi - ['AbhiRehal']('https://github.com/AbhiRehal')
+- Brooke [`brookeknowles`](https://github.com/brookeknowles)
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
@@ -132,6 +133,9 @@ General fields of contributions for each contributor is as follows:
 - [Co-programmed on user profile endpoint](https://github.com/SE701-T5/Backend/pull/101)
 - Helped with uploading of images to static folder using Multer
 
+### Brooke
+- [Co-programmed on user profile endpoint](https://github.com/SE701-T5/Backend/pull/101)
+- Helped with uploading of images to static folder using Multer
 
 **To view the contributions of the frontend team visit the [frontend repository Wiki](https://github.com/SE701-T5/Frontend/wiki/Contributions)**
 
