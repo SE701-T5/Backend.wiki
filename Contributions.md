@@ -135,7 +135,10 @@ General fields of contributions for each contributor is as follows:
 
 ### Simon
 - [Fix existing endpoints](https://github.com/SE701-T5/Backend/pull/102)
+  - Implement the feature of community update endpoint
 - [Assist with converting endpoints from callback to promises](https://github.com/SE701-T5/Backend/pull/102)
+  - Partially refactor the data validation logic in the communities endpoints
+  - Code review of converted promises
 
 ### Abhi
 - [Co-programmed on user profile endpoint](https://github.com/SE701-T5/Backend/pull/101)
